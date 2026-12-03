@@ -225,6 +225,15 @@ Built at **Smart Solutions System (SSS MChJ)**. The code belongs to the company,
 
 ---
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dilshojon216/dilshojon216/output/github-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/dilshojon216/dilshojon216/output/github-snake.svg" alt="Contribution snake"/>
+  </picture>
+</p>
+
+---
+
 ## 🤝 Get in touch
 
 Open to work and collaboration on **IoT telemetry**, **AgriTech** and **tabular ML**.

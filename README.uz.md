@@ -225,6 +225,15 @@ Algoritm mashqlari — NeetCode yechimlari va Advent of Code.
 
 ---
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dilshojon216/dilshojon216/output/github-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/dilshojon216/dilshojon216/output/github-snake.svg" alt="Contribution snake"/>
+  </picture>
+</p>
+
+---
+
 ## 🤝 Bogʻlanish
 
 **IoT telemetriya**, **AgriTech** va **tabular ML** boʻyicha ish va hamkorlikka ochiqman.
