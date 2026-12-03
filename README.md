@@ -205,6 +205,18 @@ Built at **Smart Solutions System (SSS MChJ)**. The code belongs to the company,
 
 ---
 
+## 🎓 Certifications
+
+| | Certificate | Issuer | Date | |
+|:--:|---|---|---|---|
+| 🤖 | **Data Science & Artificial Intelligence** — practicum<br><sub>TensorFlow · PyTorch · Keras · scikit-learn · Pandas · NumPy · fast.ai</sub> | Mohirdev | Sep 2026 | [📄 PDF](certificates/2026-mohirdev-data-science-ai.pdf) |
+| ⚙️ | **Express Backend** | 42.uz | May 2026 | [📄 PDF](certificates/2026-42uz-express-backend.pdf) |
+| 📱 | **Flutter Advanced — Clean Architecture & MVVM**<br><sub>22 hours</sub> | Udemy | Oct 2024 | [✅ Verify](https://ude.my/UC-b5a1c941-c39a-41ee-bf25-9acc4927306c) · [📄 PDF](certificates/2024-udemy-flutter-advanced-clean-architecture.pdf) |
+| 🧮 | **JavaScript Algorithms and Data Structures**<br><sub>~300 hours</sub> | freeCodeCamp | Sep 2023 | [✅ Verify](https://freecodecamp.org/certification/dilshodjon216/javascript-algorithms-and-data-structures) · [📄 PDF](certificates/2023-freecodecamp-js-algorithms-data-structures.pdf) |
+| 🟢 | **Android Development** | PDP (Personal Development Process) | Dec 2020 | [📄 PDF](certificates/2020-pdp-android-development.pdf) |
+
+---
+
 ## 📚 Currently learning
 
 - 🤖 **ML and deep learning** — from tabular models toward production serving

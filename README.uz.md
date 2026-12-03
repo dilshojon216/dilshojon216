@@ -205,6 +205,18 @@ Algoritm mashqlari — NeetCode yechimlari va Advent of Code.
 
 ---
 
+## 🎓 Sertifikatlar
+
+| | Sertifikat | Kim bergan | Sana | |
+|:--:|---|---|---|---|
+| 🤖 | **Data Science va Sunʼiy intellekt** — praktikum<br><sub>TensorFlow · PyTorch · Keras · scikit-learn · Pandas · NumPy · fast.ai</sub> | Mohirdev | 2026-sentabr | [📄 PDF](certificates/2026-mohirdev-data-science-ai.pdf) |
+| ⚙️ | **Express Backend** | 42.uz | 2026-may | [📄 PDF](certificates/2026-42uz-express-backend.pdf) |
+| 📱 | **Flutter Advanced — Clean Architecture & MVVM**<br><sub>22 soat</sub> | Udemy | 2024-oktabr | [✅ Tekshirish](https://ude.my/UC-b5a1c941-c39a-41ee-bf25-9acc4927306c) · [📄 PDF](certificates/2024-udemy-flutter-advanced-clean-architecture.pdf) |
+| 🧮 | **JavaScript Algorithms and Data Structures**<br><sub>~300 soat</sub> | freeCodeCamp | 2023-sentabr | [✅ Tekshirish](https://freecodecamp.org/certification/dilshodjon216/javascript-algorithms-and-data-structures) · [📄 PDF](certificates/2023-freecodecamp-js-algorithms-data-structures.pdf) |
+| 🟢 | **Android Development** | PDP (Personal Development Process) | 2020-dekabr | [📄 PDF](certificates/2020-pdp-android-development.pdf) |
+
+---
+
 ## 📚 Hozir nima oʻrganyapman
 
 - 🤖 **ML va deep learning** — tabular modellardan production serving tomoniga
