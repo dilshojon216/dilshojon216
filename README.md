@@ -1,398 +1,227 @@
-<div align="center">
-  <img src="https://media.giphy.com/media/jdPMeyv9rn0hZHh8n9/giphy.gif" width="120" alt="Developer GIF"/>
-  
-# 👋 Assalomu alaykum — Men **Dilshodjon Xasanboyev**
-  
-### 🚀 Full-Stack Developer | IoT, AgriTech & FinTech Specialist
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Dilshodjon%20Xasanboyev&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Backend%20engineer%20%C2%B7%20IoT%20telemetry%20%26%20data%20systems&descSize=18&descAlignY=58&animation=fadeIn" alt="Dilshodjon Xasanboyev" width="100%"/>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2000&pause=1000&center=true&vCenter=true&multiline=true&width=600&height=100&lines=NestJS+Backend+Engineer;Flutter+Mobile+Developer;IoT+%26+Hardware+Integrator;Smart+Agriculture+Solutions)](https://git.io/typing-svg)
-  
-  <div id="badges">
-    <a href="https://t.me/dilshodjon216">
-      <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Badge"/>
-    </a>
-    <a href="https://www.linkedin.com/in/dilshodjon-xasanboyev/">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-    </a>
-    <a href="https://twitter.com/dilshodjon216">
-      <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
-    </a>
-    <a href="mailto:dilshodjon216@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge"/>
-    </a>
-    <a href="https://leetcode.com/u/dilshodjon216/">
-      <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Badge"/>
-    </a>
-  </div>
-  
-  <img src="https://komarev.com/ghpvc/?username=dilshojon216&style=flat-square&color=blue" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/dilshojon216?label=Followers&style=flat-square&color=blue" alt="GitHub followers"/>
-  <img src="https://img.shields.io/github/stars/dilshojon216?label=Stars&style=flat-square&color=yellow" alt="GitHub stars"/>
-  
-  **📍 Tashkent, Uzbekistan** • **🔥 Currently Available for Projects** • **💬 Open to Collaboration**
-  
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px" alt="Wave GIF"/>
-</div>
+<p align="center">
+  <a href="https://github.com/dilshojon216">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=From+a+sensor+in+the+field+to+a+number+you+can+trust;NestJS+%C2%B7+Kafka+%C2%B7+TimescaleDB+%C2%B7+MQTT;Flutter+apps+for+real+field+operations;Tabular+ML+%E2%86%92+ONNX+%E2%86%92+production" alt="Typing intro"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://t.me/dilshodjon216"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+  <a href="https://www.linkedin.com/in/dilshodjon-xasanboyev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:dilshodjon216@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://leetcode.com/u/dilshodjon216/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="https://huggingface.co/dilshodjon216"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
+</p>
+
+<p align="center">
+  📍 Tashkent, Uzbekistan &nbsp;·&nbsp; 🌐 <b>English</b> | <a href="README.uz.md">Oʻzbekcha</a> &nbsp;·&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=dilshojon216&style=flat-square&color=38BDF8&label=profile+views" alt="Profile views" align="center"/>
+</p>
 
 ---
 
-## 🧑‍💻 **Men haqimda**
-
-Men — dasturiy ta'minot ishlab chiquvchi, asosan **NestJS backend** va **Flutter mobil frontend** yo'nalishida ishlayman. So'nggi yillarda **IoT**, **AgriTech** va **FinTech** sohalarida real tizimlarni ishlab chiqqanman.
-
-**Ishimning asosiy yo'nalishi:**
-
-- 🌊 **Real vaqt ma'lumotlarini yig'ish va tahlil qilish**
-- 🔧 **Sensorlar va IoT qurilmalari bilan integratsiya**
-- 📱 **Foydalanuvchi uchun qulay interfeyslar yaratish**
-- 🏗️ **Toza arxitektura va mikroxizmatlar**
-
-**Tajriba sohalari:**
-
-- 🌾 Smart qishloq xo'jaligi (IoT irrigation, NDVI monitoring, suv nazorati)
-- 💳 To'lov tizimlari integratsiyasi (Click, Payme, USSD)
-- 📱 Mobil ilovalar (Flutter, Bloc arxitekturasi, i18n)
-- 🧠 CI/CD jarayonlari va DevOps
-
----
-
-## 🛠 **Texnik ko'nikmalar**
-
-<div align="center">
-
-### **Backend Development**
-
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS"/>
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
-
-### **Mobile Development**
-
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
-
-### **IoT & Hardware**
-
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" alt="Arduino"/>
-<img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=STMicroelectronics&logoColor=white" alt="STM32"/>
-<img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT"/>
-
-### **DevOps & Tools**
-
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions"/>
-<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
-
-</div>
-
-**Texnik Stack:**
-
-- **Backend:** `NestJS` · `TypeScript` · `PostgreSQL` · `MongoDB` · `Redis` · `MQTT (EMQX)` · `REST/GraphQL`
-- **Frontend:** `Flutter` · `Dart` · `React` · `PWA`
-- **IoT & Embedded:** `Arduino` · `STM32` · `RS-NPK-01` · `RS-ECTh-N01-TR` · `AS7265x`
-- **Algorithms & DS:** `LeetCode` · `Data Structures` · `Problem Solving` · `Competitive Programming`
-- **Infra & DevOps:** `Docker` · `Nginx` · `GitHub Actions` · `PM2` · `Tailscale`
-- **Data & Analytics:** `NDVI` · `Weather APIs` · `Irrigation models`
-
----
-
-## 🚀 **Asosiy loyihalar**
-
-### 🌊 **AgroFlow AI**
->
-> Qishloq xo'jaligida suv resurslarini real vaqt monitoring qilish, soliq hisobi va irrigatsiyani optimallashtirish tizimi.
-
-<div align="left">
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT"/>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=Arduino&logoColor=white" alt="Arduino"/>
-</div>
-
-**Xususiyatlari:**
-
-- 🧭 Real-time sensor monitoring (flow, level, temperature)
-- 🧾 Suv solig'i hisob-kitobi, irrigatsiya normativlari
-- 📡 MQTT (EMQX) + PostgreSQL + MongoDB arxitektura
-- 📱 Flutter mobil ilova va web dashboard
-- 🌐 **Modullar:** stations, fields, crops, reports, tax monitoring
-
----
-
-### 💳 **TezTulov**
->
-> Mahalliy PSP (Click, Payme) orqali mikroto'lovlarni amalga oshirish platformasi.
-
-<div align="left">
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
-</div>
-
-**Xususiyatlari:**
-
-- 🔐 Tokenization va USSD push to'lov jarayonlari
-- 🧾 Komissiya, tranzaksiya, merchant accounting modullari
-- ⚙️ API Gateway + Microservices (Auth, Payment, Commission, Ledger)
-- 📲 Flutter frontend va admin dashboard
-- 🧭 **Domain:** tez-tolov.uz
-
----
-
-### 🐄 **AniTrackAI**
->
-> Chorvachilik uchun GPS va sensorli aqlli collar qurilmasi.
-
-<div align="left">
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=Arduino&logoColor=white" alt="Arduino"/>
-  <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=STMicroelectronics&logoColor=white" alt="STM32"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS"/>
-</div>
-
-**Xususiyatlari:**
-
-- 🛰 GPS + faoliyat monitoringi (harorat, harakat)
-- 📶 IoT gateway orqali serverga real-time data yuborish
-- 🧠 Ma'lumotlar tahlili va xabarnoma tizimi
-- 🌿 AgroFlow tizimi bilan integratsiya qilinadi
-
----
-
-### 📚 **Yodla**
->
-> Ingliz tili so'z boyligini yodlashga yordam beruvchi EdTech platformasi.
-
-<div align="left">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS"/>
-  <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/>
-</div>
-
-**Xususiyatlari:**
-
-- 📱 Flutter mobil ilova (Elingo UI asosida)
-- 🧠 JSON i18n (Uz, Ru, En) - ko'p tillilik
-- 📤 So'zlar yuklash (PDF, Word, Excel formatlardan)
-- 👨‍🏫 Teacher mode, assignments, leaderboards
-- 🧭 Telegram bot integratsiyasi (keyingi bosqich)
-
----
-
-## 🏅 **Mukofotlar va Tan olinish**
-
-<div align="center">
-
-### 🎖️ **Professional Achievements**
-- 💻 **5+ yillik** dasturlash tajribasi
-- 🚀 **15+ loyiha** production muhitida ishlamoqda
-- � **AgroFlow** - real foydalanuvchilar bilan IoT loyiha
-- 📱 **Flutter** - 20+ mobil ilovalar yaratildi
-
-### 📜 **O'rganilayotgan/Rejalar**
-- ☁️ **AWS/Azure** - Cloud services o'rganish jarayonida
-- 🤖 **AI/ML** - Machine Learning asoslari  
-- 🔒 **Blockchain** - FinTech uchun research
-- 📊 **Data Science** - Agricultural analytics
-
-</div>
-
----
-
-## 📊 **GitHub Statistikalar**
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=dilshojon216&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dilshojon216&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=dilshojon216&theme=tokyonight&hide_border=true)
-
-![LeetCode Stats](https://leetcode-stats-six.vercel.app/?username=dilshodjon216&theme=dark)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=dilshojon216&theme=tokyo-night&hide_border=true)
-
-</div>
-
----
-
-## 🎖️ **O'rganayotgan texnologiyalar va maqsadlar**
-
-<div align="center">
-
-### 📚 **Hozirda o'rganayotgan**
-- 🎯 **IoT Development** - STM32 bilan amaliy tajriba
-- 🚀 **Flutter** - Mobil dasturlash o'rganish
-- ⚡ **NestJS** - Backend dasturlash asoslari
-- 💾 **PostgreSQL** - Ma'lumotlar bazasi texnologiyalari
-
-### � **Loyiha rejalarim**
-- 📈 **5+** Ta'lim loyihalari (GitHub'da)
-- 🌟 **1-2** IoT tajriba loyihalari
-- � **Pet projektlar** - shaxsiy rivojlanish uchun
-- � **Open Source** - jamoa bilan ishlash tajribasi
-
-</div>
-
----
-
----
-
-## 🎯 **Maqsadlar va orzular**
-
-<div align="center">
-
-### 🌱 **Kelajak loyihalari**
-- 🚿 **IoT** loyihalari orqali atrof-muhitni himoya qilish
-- 🌾 **AgriTech** sohasi uchun echimlar yaratish
-- 🌍 **O'zbek dasturchilar** hamjamiyatiga hissa qo'shish
-- ♻️ **Sustainable** texnologiyalar rivojlantirish
-
-### 👥 **Jamoa bilan ishlash**
-- 📚 **Texnik bilim** almashish
-- 🎓 **O'qish va o'rgatish** jarayoni
-- 🔄 **Open Source** loyihalarda faol ishtirok
-- 💡 **Yangi g'oyalar** bilan tajriba qilish
-- 🎤 **10+** konferensiyalarda ma'ruza qilgan
-
-</div>
-
----
-
-## 🏆 **Professional yo'nalish**
-
-<div align="center">
-
-### 🎯 **Ixtisoslik sohalari**
-
-```
-🌾 AgriTech Solutions    💳 FinTech Systems    🔧 IoT Development
-📱 Mobile Applications   🌐 Web Development    ☁️ Cloud Architecture
+## 👨‍💻 What I do
+
+I build the path from a device in a field to a number somebody signs off on.
+
+```text
+ sensor ──LoRaWAN/MQTT──▶ broker ──▶ Kafka ──▶ TimescaleDB
+                                                  │
+                                    raw ──▶ hourly ──▶ daily ──▶ monthly
+                                                  │
+                                             API ──▶ Flutter app · web dashboard
 ```
 
-### 🔥 **Hozirgi e'tibor**
+The hard part is not the protocol. It is that **nothing on this path throws an error when it goes wrong.** A meter under-reports, a device clock drifts into 2080, a late reading never reaches the aggregate — and the dashboard still shows a clean number.
 
-- **Real-time monitoring** va **data pipelines** yaratish
-- **Mobil ilova** va **backend integratsiyasi**
-- **Startup** va **grant loyihalari** uchun texnik arxitektura
-- **Smart Agriculture** va **FinTech** echimlari
+> 🔍 Most of my work is finding those **silent failures** and putting a measurement where the assumption was.
 
-</div>
+Lately I have been taking that habit into **ML**: tabular models, ONNX for Python-free serving, and wiring predictions into an existing NestJS backend.
 
 ---
 
-## 📅 **Tech Journey & Roadmap**
+## ⭐ Featured: Tashkent housing price
 
-<div align="center">
+<table>
+<tr>
+<td width="60%" valign="top">
 
-### 🛤️ **Development Timeline**
-```
-2022 ━━━━━━━━━ Dasturlash bilan tanishish
-2023 ━━━━━━━━━ Java asoslarini o'rganish
-2024 ━━━━━━━━━ Flutter va NestJS o'rganish
-2025 ━━━━━━━━━ IoT va ilg'or texnologiyalar
-```
+**[tashkent-housing-price](https://github.com/dilshojon216/tashkent-housing-price)** predicts apartment prices from Tashkent listings.
 
-### 🎯 **2025 Maqsadlarim**
-- 🤖 **IoT loyihalari** - STM32 bilan amaliy tajriba
-- ☁️ **Backend rivojlantirish** - NestJS va PostgreSQL
-- 📊 **Mobile dasturlar** - Flutter bilan
-- 🔒 **Kod sifati** - Clean Code va Best Practices
-- 🌍 **Portfolio** - GitHub'da loyihalar to'plash
+CatBoost trains in Python — production has **no Python at all**. The deploy artifact is one Node image and two files.
 
-</div>
+The risk: preprocessing now lives in **two languages**. If they drift, production silently disagrees with the notebook. So agreement is proven automatically, at four levels 👉
 
----
+- 🎯 **MAPE 12.38 %** — 34 % better than a district-median baseline
+- 🧭 **14.09 %** with a spatial split (6 400 rows share only 702 geocoded points) — reported, not hidden
 
-## 📄 **Professional hujjatlar**
+<a href="https://huggingface.co/spaces/dilshodjon216/tashkent-housing-price"><img src="https://img.shields.io/badge/▶_Live_demo-runs_in_your_browser-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Live demo"/></a>
 
-- 📥 **[CV (PDF)](./resume.pdf)** *(Resume yuklab olish)*
-- 🌐 **[Portfolio Website](https://dilshojon216.github.io)** *(GitHub Pages)*
-- 📊 **[Project Demos](./demos/)** *(Loyiha video va rasmlar)*
-- 📚 **[Technical Blog](https://dev.to/dilshojon216)** *(Texnik maqolalar)*
-- 🎥 **[YouTube Channel](https://youtube.com/@dilshojon216)** *(Video darsliklar)*
+</td>
+<td width="40%" valign="top">
 
----
+| Level | Compared | Max diff |
+|:--:|---|--:|
+| 1 | features (200×22) | `2.2e-12` |
+| 2 | ONNX output | `1.9e-6` |
+| 3 | price, relative | `1.9e-4 %` |
+| 4 | `/predict` HTTP | ✅ ±$1 |
 
-## 🛡️ **O'rganayotgan sohalar**
+<p align="center">
+<img src="https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logoColor=black" alt="CatBoost"/>
+<img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX"/>
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS"/>
+</p>
 
-<div align="center">
-
-### 🔒 **Xavfsizlik asoslari**
-- 🔐 **Authentication** tushunchalarini o'rganish
-- 🛡️ **HTTPS** va basic security principles
-- 📊 **Error handling** va **Logging** basics
-- 🚨 **Testing** yondashuvlarini o'rganish
-
-### 📈 **Performance va Best Practices**
-- ⚡ **Database** bilan samarali ishlash
-- 🌐 **API** yaratish va ishlatish
-- 📦 **Clean Code** yozish tamoyillari
-- 🚀 **Version Control** (Git) bilan ishlash
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
-## 📫 **Bog'lanish**
+## 📦 Open source
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 💬 **Muloqot qilaylik!**
+### 🛰️ [commander](https://github.com/dilshojon216/commander)
+One control centre for Claude Code sessions across Mac, Ubuntu and Windows. Signed commands, approvals, usage limits — web, macOS menu bar, Flutter and Telegram clients.
 
-**Professional aloqa:**
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/> <img src="https://img.shields.io/badge/TimescaleDB-FDB515?style=flat-square&logo=timescale&logoColor=black"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
 
-- 📩 **Email:** [dilshodjon216@gmail.com](mailto:dilshodjon216@gmail.com)
-- 💬 **Telegram:** [@dilshodjon216](https://t.me/dilshodjon216)
-- 💼 **LinkedIn:** [Dilshodjon Xasanboyev](https://www.linkedin.com/in/dilshodjon-xasanboyev/)
-- 🧩 **LeetCode:** [dilshodjon216](https://leetcode.com/u/dilshodjon216/)
+</td>
+<td width="50%" valign="top">
 
-**Loyiha hamkorligi:**
+### 🧱 [flutter_page_generator](https://github.com/dilshojon216/flutter_page_generator)
+CLI that scaffolds Flutter Clean Architecture projects and pages — BLoC, repository and test files from one command.
 
-- 🤝 **Startup hamkorligi** uchun ochiq
-- 💡 **IoT va AgriTech** consulting
-- 🚀 **FinTech** loyihalarda ishtirok
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/BLoC-1E88E5?style=flat-square"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏦 [bank-churn](https://github.com/dilshojon216/bank-churn)
+Bank customer churn probability.
+**ROC AUC 0.9338** CV · **0.93845** public LB.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🩺 [diabetes-classification](https://github.com/dilshojon216/diabetes-classification)
+Pima diabetes screening.
+ROC AUC **0.791 → 0.838**, recall **0.50 → 0.75**.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧬 [cirrhosis-outcomes](https://github.com/dilshojon216/cirrhosis-outcomes)
+Multi-class cirrhosis outcome prediction — Mayo Clinic PBC data, Kaggle S3E26.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🧩 [neetcode-submissions](https://github.com/dilshojon216/neetcode-submissions) · [AoC](https://github.com/dilshojon216/AoC)
+Algorithm practice — NeetCode solutions and Advent of Code.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Algorithms-6E40C9?style=flat-square"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🎲 **Fun Facts & Qiziqarli Ma'lumotlar**
+## 🏭 Systems I work on
 
-<div align="center">
+Built at **Smart Solutions System (SSS MChJ)**. The code belongs to the company, so only my part is described.
 
-### 🎮 **Dasturlash hayoti**
-- ☕ **2-3** kofe kuniga - o'rganish uchun energiya! 
-- 🌙 **Kechqurun** - tinch muhitda kod yozish
-- 🎵 **Instrumental musiqa** - diqqatni jamlay olish uchun
-- 📚 **Kitoblar** - doimiy o'rganish
-
-### 📊 **Hozirgi holatim**
-- 💻 **GitHub'da** bir nechta pet loyihalar
-- 🐛 **O'rganish** jarayonida xatolarni tuzatish
-- 🚀 **Local** muhitda test loyihalar
-- 📱 **Flutter** bilan tajriba to'plash
-
-### 🎯 **Qiziqarli faktlar**
-- 🥇 **Dastlabki** loyiha - kalkulyator dasturi
-- 🔥 **Eng sevimli** til hozir - Dart/Flutter
-- 🌟 **Erta bilan** yangi texnologiyalarni sinab ko'rish
-- 🎉 **Muvaffaqiyat** - har yangi loyiha tayyorlash
-
-</div>
+| | System | My part |
+|:--:|---|---|
+| 🌊 | **Smart Water / Smart Channel** | Canal and hydropost telemetry — Kafka ingest, TimescaleDB aggregates, anomaly detection, reporting. An eleven-table aggregation path with a `pg_cron` health check that alerts on **silence**, not on a single failure |
+| 🌱 | **AgroFlow AI** | Smart irrigation — FAO-56 water balance, NDVI and weather integration, 12 backend microservices |
+| 🚪 | **GateIQ** | Remote control of canal gates: backend ⇄ MQTT ⇄ gateway ⇄ PLC over Modbus. Running in Xorazm |
+| 💧 | **Smart Well** | Groundwater observation-well monitoring, to the Ministry of Water Resources specification |
+| 📟 | **UzWatMet** | Management for LoRaWAN ultrasonic water meters |
+| 🛠️ | **Smart Installation** | Meter installation workflow — five roles, large deployed fleet |
 
 ---
 
-<div align="center">
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60" alt="Laptop working">
-  <br/>
-  <b>Keling, birgalikda o'rganaylik va rivojlanaylik! �</b>
+## 🚀 Personal projects
 
-</div>
+| | Project | Stage |
+|:--:|---|---|
+| 🐄 | **HerdOS** | Livestock monitoring for Central Asia: SC-01 smart collar (STM32L476 + LoRa) + NestJS + Flutter. Hardware at Rev.C — PCB rules and enclosure settled, no prototype yet |
+| 🗣️ | **Yodla** | Language-learning platform (NestJS + Flutter + Telegram bot), MVP stage |
+
+<sub>Both are independent of my employer.</sub>
+
+---
+
+## 🧰 Tech stack
+
+<table>
+<tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=nestjs,ts,nodejs,postgres,redis,kafka,mongodb&perline=10" alt="Backend"/></td></tr>
+<tr><td><b>Mobile & Web</b></td><td><img src="https://skillicons.dev/icons?i=flutter,dart,nextjs,react,tailwind&perline=10" alt="Mobile and web"/></td></tr>
+<tr><td><b>ML</b></td><td><img src="https://skillicons.dev/icons?i=python,sklearn,pytorch&perline=10" alt="ML"/></td></tr>
+<tr><td><b>Embedded</b></td><td><img src="https://skillicons.dev/icons?i=arduino&perline=10" alt="Embedded"/> &nbsp;<img src="https://img.shields.io/badge/STM32_HAL-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32" height="40"/> <img src="https://img.shields.io/badge/LoRaWAN-1F6FEB?style=for-the-badge" alt="LoRaWAN" height="40"/> <img src="https://img.shields.io/badge/Modbus-555555?style=for-the-badge" alt="Modbus" height="40"/></td></tr>
+<tr><td><b>Infra</b></td><td><img src="https://skillicons.dev/icons?i=docker,nginx,githubactions,linux,ubuntu,git&perline=10" alt="Infra"/> &nbsp;<img src="https://img.shields.io/badge/MQTT_·_EMQX-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT" height="40"/></td></tr>
+</table>
+
+---
+
+## 🧠 Problem solving
+
+<table>
+<tr>
+<td valign="middle">
+
+**872 LeetCode problems solved**
+
+- 🟢 Easy — 293
+- 🟡 Medium — 446
+- 🔴 Hard — 133
+
+</td>
+<td>
+<a href="https://leetcode.com/u/dilshodjon216/"><img src="https://leetcard.jacoblin.cool/dilshodjon216?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats"/></a>
+</td>
+</tr>
+</table>
+
+---
+
+## 📚 Currently learning
+
+- 🤖 **ML and deep learning** — from tabular models toward production serving
+- 🔌 **STM32** — low-power firmware for the SC-01 collar
+- 🇬🇧 **English** — working toward IELTS
+
+---
+
+## 🤝 Get in touch
+
+Open to work and collaboration on **IoT telemetry**, **AgriTech** and **tabular ML**.
+
+<p align="center">
+  <a href="mailto:dilshodjon216@gmail.com"><img src="https://img.shields.io/badge/dilshodjon216@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://t.me/dilshodjon216"><img src="https://img.shields.io/badge/@dilshodjon216-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" alt="footer" width="100%"/>
+</p>
