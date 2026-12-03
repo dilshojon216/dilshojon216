@@ -152,7 +152,8 @@ Algoritm mashqlari — NeetCode yechimlari va Advent of Code.
 
 | | Tizim | Mening qismim |
 |:--:|---|---|
-| 🌊 | **Smart Water / Smart Channel** | Kanal va gidropost telemetriyasi — Kafka ingest, TimescaleDB agregatlari, anomaliya aniqlash, hisobot. Oʻn bir jadvalli agregat yoʻli va `pg_cron` sogʻlomlik tekshiruvi — u bitta yiqilishga emas, **jimlikka** ogohlantirish beradi |
+| 🌊 | **Smart Water** | Daryo va kanallardagi gidropostlar telemetriyasi — suv sathi (H) va tarirovka jadvali orqali suv sarfi (Q), Kafka ingest, TimescaleDB agregatlari, anomaliya aniqlash, hisobot. Oʻn bir jadvalli agregat yoʻli va `pg_cron` sogʻlomlik tekshiruvi — u bitta yiqilishga emas, **jimlikka** ogohlantirish beradi |
+| 🚰 | **Smart Channel** | Sugʻorish kanallarida suv boshqaruvi — 7 servisli NestJS monorepo, MQTT orqali qurilma maʼlumotlari, MongoDB, suv hajmi va suv soligʻi hisobi, Modbus integratsiyasi, Flutter ilova |
 | 🌱 | **AgroFlow AI** | Aqlli sugʻorish — FAO-56 suv balansi, NDVI va ob-havo integratsiyasi, 12 backend mikroservis |
 | 🚪 | **GateIQ** | Kanal darvozalarini masofadan boshqarish: backend ⇄ MQTT ⇄ gateway ⇄ PLC (Modbus). Xorazmda ishlayapti |
 | 💧 | **Smart Well** | Kuzatuv quduqlari monitoringi, Suv xoʻjaligi vazirligi TZ si boʻyicha |

@@ -152,7 +152,8 @@ Built at **Smart Solutions System (SSS MChJ)**. The code belongs to the company,
 
 | | System | My part |
 |:--:|---|---|
-| 🌊 | **Smart Water / Smart Channel** | Canal and hydropost telemetry — Kafka ingest, TimescaleDB aggregates, anomaly detection, reporting. An eleven-table aggregation path with a `pg_cron` health check that alerts on **silence**, not on a single failure |
+| 🌊 | **Smart Water** | Hydropost telemetry for rivers and canals — water level (H) and flow (Q) via rating curves, Kafka ingest, TimescaleDB aggregates, anomaly detection, reporting. An eleven-table aggregation path with a `pg_cron` health check that alerts on **silence**, not on a single failure |
+| 🚰 | **Smart Channel** | Irrigation canal water management — NestJS monorepo of 7 services, MQTT device ingest, MongoDB, water volume and water-tax accounting, Modbus integration, Flutter app |
 | 🌱 | **AgroFlow AI** | Smart irrigation — FAO-56 water balance, NDVI and weather integration, 12 backend microservices |
 | 🚪 | **GateIQ** | Remote control of canal gates: backend ⇄ MQTT ⇄ gateway ⇄ PLC over Modbus. Running in Xorazm |
 | 💧 | **Smart Well** | Groundwater observation-well monitoring, to the Ministry of Water Resources specification |
