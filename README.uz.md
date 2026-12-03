@@ -1,6 +1,6 @@
 <!-- Sarlavha -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Dilshodjon%20Xasanboyev&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Backend%20engineer%20%C2%B7%20IoT%20telemetriya%20va%20ma%CA%BClumot%20tizimlari&descSize=18&descAlignY=58&animation=fadeIn" alt="Dilshodjon Xasanboyev" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Dilshodjon%20Hasanboyev&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Backend%20engineer%20%C2%B7%20IoT%20telemetriya%20va%20ma%CA%BClumot%20tizimlari&descSize=18&descAlignY=58&animation=fadeIn" alt="Dilshodjon Hasanboyev" width="100%"/>
 </p>
 
 <p align="center">
